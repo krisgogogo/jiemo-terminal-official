@@ -1,0 +1,11 @@
+# 真实凭证与运行数据 —— 严禁提交到任何仓库
+work/credentials-master.key
+work/admin-credentials.json
+work/bound-accounts.enc.json
+work/runtime-state.json
+
+# 依赖与日志
+node_modules/
+*.log
+.env
+.env.*

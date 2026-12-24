@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "accounts": [
+    {
+      "accountName": "Binance Skyblue-Prime",
+      "funds": 10000000
+    },
+    {
+      "accountName": "Binance Alpha-01",
+      "funds": 853284.03
+    },
+    {
+      "accountName": "Binance Alpha-02",
+      "funds": 589539.73
+    },
+    {
+      "accountName": "Binance Nova-01",
+      "funds": 914195.29
+    },
+    {
+      "accountName": "Binance Nova-02",
+      "funds": 706173.07
+    },
+    {
+      "accountName": "Binance Nova-03",
+      "funds": 373648.5
+    },
+    {
+      "accountName": "Binance Nova-04",
+      "funds": 382616.87
+    },
+    {
+      "accountName": "Binance Falcon-01",
+      "funds": 614731.41
+    },
+    {
+      "accountName": "Binance Falcon-02",
+      "funds": 796798.09
+    },
+    {
+      "accountName": "Binance Falcon-03",
+      "funds": 527083.08
+    },
+    {
+      "accountName": "Binance Falcon-04",
+      "funds": 774635.81
+    }
+  ]
+}

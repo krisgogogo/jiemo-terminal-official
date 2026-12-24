@@ -1,0 +1,15 @@
+{
+  "name": "mustard-terminal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-account exchange trading terminal",
+  "main": "work/server.js",
+  "scripts": {
+    "start": "node work/server.js",
+    "check": "node --check work/server.js",
+    "test": "node work/e2e-test.js"
+  },
+  "dependencies": {
+    "undici": "8.10.2"
+  }
+}
